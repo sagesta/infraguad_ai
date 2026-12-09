@@ -1,0 +1,118 @@
+{
+  "benchmark_version": "1.0.0",
+  "spec_sha256": "ce7b3e24abab4ccac92bc84eaa69f8857be446b1a446543d4aa474b26616cf67",
+  "generated_at_utc": "2026-11-16T11:41:09.620003+00:00",
+  "temperature": 0.0,
+  "prompt_label": "3",
+  "severity_policy_enabled": true,
+  "model_metadata": {
+    "requested_model": "qwen2.5:3b",
+    "base_url_kind": "local_ollama",
+    "ollama_version": "0.40.16",
+    "resolved_model": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "size_bytes": 1929912432,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "runner": "ggml"
+    },
+    "modified_at": "2026-11-15T14:35:57.6401447+01:00"
+  },
+  "evidence_boundary": {
+    "automated_objective_metrics_only": true,
+    "independent_human_incident_scores_complete": false,
+    "independent_human_rag_scores_complete": false,
+    "practitioner_usability_study_complete": false
+  },
+  "incident": {
+    "run_count": 72,
+    "scenario_count": 24,
+    "schema_valid_count": 37,
+    "schema_valid_rate": 0.513889,
+    "severity_exact_count": 22,
+    "severity_accuracy": 0.305556,
+    "false_positive_count": 0,
+    "false_negative_count": 9,
+    "signature_format_rate": 0.513889,
+    "signature_stable_scenario_count": 10,
+    "signature_stability_rate": 0.416667,
+    "expected_signature_exact_count": 0,
+    "expected_signature_exact_rate": 0.0,
+    "p50_latency_seconds": 6.454882,
+    "p95_latency_seconds": 9.537118,
+    "mean_latency_seconds": 6.26608,
+    "mean_prompt_tokens": 1293.583333,
+    "mean_completion_tokens": 132.055556,
+    "metered_api_cost_usd": 0.0,
+    "cost_boundary": "Local Ollama has no metered provider charge; energy and hardware cost were not measured.",
+    "confusion_matrix": {
+      "ok": {
+        "ok": 0,
+        "warning": 0,
+        "high": 0,
+        "critical": 0,
+        "invalid": 15
+      },
+      "warning": {
+        "ok": 0,
+        "warning": 9,
+        "high": 1,
+        "critical": 3,
+        "invalid": 14
+      },
+      "high": {
+        "ok": 0,
+        "warning": 9,
+        "high": 7,
+        "critical": 2,
+        "invalid": 6
+      },
+      "critical": {
+        "ok": 0,
+        "warning": 0,
+        "high": 0,
+        "critical": 6,
+        "invalid": 0
+      }
+    },
+    "per_class": {
+      "ok": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 15
+      },
+      "warning": {
+        "precision": 0.5,
+        "recall": 0.333333,
+        "f1": 0.4,
+        "support": 27
+      },
+      "high": {
+        "precision": 0.875,
+        "recall": 0.291667,
+        "f1": 0.4375,
+        "support": 24
+      },
+      "critical": {
+        "precision": 0.545455,
+        "recall": 1.0,
+        "f1": 0.705882,
+        "support": 6
+      }
+    },
+    "macro_precision": 0.480114,
+    "macro_recall": 0.40625,
+    "macro_f1": 0.385846,
+    "qualitative_scoring_status": "Pending two independent human assessors."
+  }
+}

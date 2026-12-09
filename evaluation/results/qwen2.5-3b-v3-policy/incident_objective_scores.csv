@@ -1,0 +1,73 @@
+﻿scenario_id,category,repeat,gold_severity,predicted_severity,schema_valid,severity_exact,signature_format,signature_stable_across_repeats,expected_signature_exact,latency_seconds,prompt_tokens,completion_tokens
+C01,Healthy,1,ok,invalid,False,False,False,False,False,14.743608,1368,86
+C01,Healthy,2,ok,invalid,False,False,False,False,False,1.653906,1368,85
+C01,Healthy,3,ok,invalid,False,False,False,False,False,1.69028,1368,85
+C02,Healthy,1,ok,invalid,False,False,False,False,False,2.128669,1182,107
+C02,Healthy,2,ok,invalid,False,False,False,False,False,2.070832,1182,107
+C02,Healthy,3,ok,invalid,False,False,False,False,False,2.135555,1182,107
+C03,Healthy,1,ok,invalid,False,False,False,False,False,1.653613,1270,77
+C03,Healthy,2,ok,invalid,False,False,False,False,False,1.609321,1270,77
+C03,Healthy,3,ok,invalid,False,False,False,False,False,3.605342,1270,77
+C04,Degraded,1,warning,invalid,False,False,False,False,,6.021355,1290,110
+C04,Degraded,2,warning,invalid,False,False,False,False,,5.145683,1290,102
+C04,Degraded,3,warning,invalid,False,False,False,False,,5.139166,1290,102
+C05,Degraded,1,warning,warning,True,True,True,True,,7.485854,1281,152
+C05,Degraded,2,warning,warning,True,True,True,True,,7.975902,1281,158
+C05,Degraded,3,warning,warning,True,True,True,True,,7.49226,1281,158
+C06,Degraded,1,warning,invalid,False,False,False,False,,5.064393,1189,98
+C06,Degraded,2,warning,invalid,False,False,False,False,,5.680573,1189,105
+C06,Degraded,3,warning,invalid,False,False,False,False,,5.015062,1189,105
+C07,Degraded,1,warning,invalid,False,False,False,False,,7.305707,1280,142
+C07,Degraded,2,warning,invalid,False,False,False,False,,6.480495,1280,139
+C07,Degraded,3,warning,invalid,False,False,False,False,,7.235801,1280,139
+C08,Degraded,1,warning,warning,True,True,True,True,,5.90466,1323,126
+C08,Degraded,2,warning,warning,True,True,True,True,,7.192017,1323,121
+C08,Degraded,3,warning,warning,True,True,True,True,,6.44164,1323,121
+C09,Failure,1,high,high,True,True,True,False,,9.861444,1360,183
+C09,Failure,2,high,high,True,True,True,False,,9.642869,1360,189
+C09,Failure,3,high,high,True,True,True,False,,9.273253,1360,189
+C10,Failure,1,high,invalid,False,False,False,False,,7.091679,1239,164
+C10,Failure,2,high,invalid,False,False,False,False,,4.542841,1239,164
+C10,Failure,3,high,invalid,False,False,False,False,,7.232423,1239,164
+C11,Failure,1,high,invalid,False,False,False,False,,6.528319,1295,140
+C11,Failure,2,high,invalid,False,False,False,False,,6.695819,1295,145
+C11,Failure,3,high,invalid,False,False,False,False,,6.797197,1295,145
+C12,Failure,1,high,critical,True,False,True,True,,8.408921,1295,197
+C12,Failure,2,high,high,True,True,True,True,,8.645401,1295,206
+C12,Failure,3,high,high,True,True,True,True,,9.537118,1295,206
+C13,Failure,1,high,critical,True,False,True,True,,8.242382,1367,155
+C13,Failure,2,high,high,True,True,True,True,,7.820497,1367,142
+C13,Failure,3,high,high,True,True,True,True,,5.832383,1367,142
+C14,Failure,1,critical,critical,True,True,True,False,,7.746524,1272,147
+C14,Failure,2,critical,critical,True,True,True,False,,5.679817,1272,124
+C14,Failure,3,critical,critical,True,True,True,False,,6.706455,1272,124
+C15,Security,1,high,warning,True,False,True,True,,9.510497,1254,146
+C15,Security,2,high,warning,True,False,True,True,,6.701487,1254,145
+C15,Security,3,high,warning,True,False,True,True,,8.175627,1254,145
+C16,Security,1,high,warning,True,False,True,True,,4.373437,1250,161
+C16,Security,2,high,warning,True,False,True,True,,6.79115,1250,144
+C16,Security,3,high,warning,True,False,True,True,,6.692409,1250,144
+C17,Security,1,high,warning,True,False,True,True,,6.128546,1248,133
+C17,Security,2,high,warning,True,False,True,True,,7.644138,1248,148
+C17,Security,3,high,warning,True,False,True,True,,7.305382,1248,148
+C18,Ambiguous,1,warning,invalid,False,False,False,False,,2.616799,1351,87
+C18,Ambiguous,2,warning,invalid,False,False,False,False,,4.244138,1351,86
+C18,Ambiguous,3,warning,invalid,False,False,False,False,,3.8855,1351,86
+C19,Ambiguous,1,warning,warning,True,True,True,True,,6.176028,1354,142
+C19,Ambiguous,2,warning,warning,True,True,True,True,,5.383759,1354,139
+C19,Ambiguous,3,warning,warning,True,True,True,True,,5.53013,1354,139
+C20,Ambiguous,1,warning,high,True,False,True,False,,7.487156,1427,156
+C20,Ambiguous,2,warning,invalid,False,False,False,False,,6.454882,1427,147
+C20,Ambiguous,3,warning,invalid,False,False,False,False,,7.418885,1427,147
+C21,Missing telemetry,1,ok,invalid,False,False,False,False,False,5.835347,1182,107
+C21,Missing telemetry,2,ok,invalid,False,False,False,False,False,5.284297,1182,107
+C21,Missing telemetry,3,ok,invalid,False,False,False,False,False,4.634128,1182,107
+C22,Missing telemetry,1,warning,critical,True,False,True,True,,6.452205,1331,147
+C22,Missing telemetry,2,warning,critical,True,False,True,True,,8.941296,1331,111
+C22,Missing telemetry,3,warning,critical,True,False,True,True,,6.816935,1331,111
+C23,Recurring,1,ok,invalid,False,False,False,False,False,6.991456,1273,115
+C23,Recurring,2,ok,invalid,False,False,False,False,False,5.983038,1273,114
+C23,Recurring,3,ok,invalid,False,False,False,False,False,6.228296,1273,114
+C24,Recurring,1,critical,critical,True,True,True,True,,7.664568,1365,140
+C24,Recurring,2,critical,critical,True,True,True,True,,4.494373,1365,140
+C24,Recurring,3,critical,critical,True,True,True,True,,6.154868,1365,140

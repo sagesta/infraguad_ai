@@ -1,0 +1,175 @@
+{
+  "benchmark_version": "1.0.0",
+  "spec_sha256": "ce7b3e24abab4ccac92bc84eaa69f8857be446b1a446543d4aa474b26616cf67",
+  "spec_path": "C:\\Users\\adebo\\PROJECTS\\infraguad_ai\\evaluation\\benchmark_v1.json",
+  "started_or_resumed_at_utc": "2026-11-16T11:41:16.523823+00:00",
+  "runs_per_case": 3,
+  "temperature": 0.0,
+  "model_metadata": {
+    "requested_model": "qwen2.5:3b",
+    "base_url_kind": "local_ollama",
+    "ollama_version": "0.40.16",
+    "resolved_model": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "size_bytes": 1929912432,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "3.1B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 2048,
+      "runner": "ggml"
+    },
+    "modified_at": "2026-11-15T14:35:57.6401447+01:00"
+  },
+  "source_snapshot": {
+    "combined_sha256": "d42c5d47c2fe36a7cd50df9b9928e2514bc77b914ab41f015e553710437426cd",
+    "file_count": 26,
+    "files": [
+      {
+        "path": "agent/llm/prompts.py",
+        "sha256": "8ddde7d3eceb8faee52e45fee01ab293ddf829010747b64aa6ce01bf30afd1ec",
+        "bytes": 5430
+      },
+      {
+        "path": "agent/llm/schema.py",
+        "sha256": "50ac920dfd0fa9ddfa64fa53a218536608fd98def3d5b0201afdfe9ac44ca00c",
+        "bytes": 10299
+      },
+      {
+        "path": "agent/rag/local_runbooks_loader.py",
+        "sha256": "1647d2d6ea62ff58875a71571068b7fb30cac65ee104abc5522048bdfd68c569",
+        "bytes": 2474
+      },
+      {
+        "path": "agent/rag/vector_store.py",
+        "sha256": "9006a0f402e88ac6607fc5b69944a7de50152726c2bc3987c1449ad01690cd0c",
+        "bytes": 6299
+      },
+      {
+        "path": "evaluation/benchmark_v1.json",
+        "sha256": "ce7b3e24abab4ccac92bc84eaa69f8857be446b1a446543d4aa474b26616cf67",
+        "bytes": 21677
+      },
+      {
+        "path": "evaluation/run_benchmark.py",
+        "sha256": "accde9232d57016f37c3e1d0c6139f58fdde172456987e368cdf203e67d580ed",
+        "bytes": 40349
+      },
+      {
+        "path": "runbooks/application/api-latency-high.md",
+        "sha256": "9ad51ae598c879d3eec74df884fdfbd30ea6baaaa01288894c54cba26b4fe9f6",
+        "bytes": 1348
+      },
+      {
+        "path": "runbooks/application/database-connection-exhaustion.md",
+        "sha256": "81e1b4b62df87e333863395ec131698f61b17cbce99bfd9587b5870849c07d99",
+        "bytes": 1433
+      },
+      {
+        "path": "runbooks/application/http-5xx-spike.md",
+        "sha256": "23647f6238a97d435f354362b844a7c5ceafba6674af6d87290d50b0898e1bf1",
+        "bytes": 1981
+      },
+      {
+        "path": "runbooks/application/redis-unavailable.md",
+        "sha256": "cf31519c8d229da9778077ce47de85543fe54cb407865cab58654f70a69e52d7",
+        "bytes": 1376
+      },
+      {
+        "path": "runbooks/containers/container-restart-loop.md",
+        "sha256": "be1b460bab50f5e4d647aa4205dabc787913a4c781e3e1caeab983e52b620465",
+        "bytes": 1830
+      },
+      {
+        "path": "runbooks/containers/container-unhealthy.md",
+        "sha256": "c1840bee234ff47f4f31b47c6d17d82c349d471d7deff875298f99e7ffca88e9",
+        "bytes": 1407
+      },
+      {
+        "path": "runbooks/containers/deployment-regression.md",
+        "sha256": "ffa2cd875c079fede93941cca172a181f8133e2ea429115f90830c1fa3ec32aa",
+        "bytes": 1464
+      },
+      {
+        "path": "runbooks/infrastructure/cpu-saturation.md",
+        "sha256": "bce06d322b5c1c7d6bc8f24bd9e2c85efbf7a2b0b6e9ae3e56ffa86d99dfc0a2",
+        "bytes": 1595
+      },
+      {
+        "path": "runbooks/infrastructure/disk-space-high.md",
+        "sha256": "61b9ba00055062270f2ea5e519547df9c7410eb23411b93b0460ba03a1a8e6b5",
+        "bytes": 2242
+      },
+      {
+        "path": "runbooks/infrastructure/dns-resolution-failure.md",
+        "sha256": "2ec17ec1192054cb7ac1ab046904b6996b849405fedfbc3c6bd6aed9a5241468",
+        "bytes": 1339
+      },
+      {
+        "path": "runbooks/infrastructure/load-average-high.md",
+        "sha256": "483500ee3b4c8f9eb6e4f746120fdf15abf656ab24439d7c10bf9886a8acc06a",
+        "bytes": 1318
+      },
+      {
+        "path": "runbooks/infrastructure/memory-pressure.md",
+        "sha256": "11120bc9810cc848634e8261215a23713cfd525fecf3b7a7e674a1e0d1f2ca5f",
+        "bytes": 1490
+      },
+      {
+        "path": "runbooks/infrastructure/network-latency.md",
+        "sha256": "2565ecafbc8d2a6362aca32b4c95e60d448605bc2fed8ab77d15f977a38ec72d",
+        "bytes": 1490
+      },
+      {
+        "path": "runbooks/observability/http-probe-failure.md",
+        "sha256": "694a498e5c16b9d4c0dafcbd218a31edb5129c34961d4570f24e6a8123cd5914",
+        "bytes": 1762
+      },
+      {
+        "path": "runbooks/observability/loki-ingestion-gap.md",
+        "sha256": "6cd99c43717bb409b3193745b4cff6e47179f31bc581d7b956d89284d333097d",
+        "bytes": 1486
+      },
+      {
+        "path": "runbooks/observability/metrics-stale.md",
+        "sha256": "0aaa50eec0592a4256bbf0817d80f01bbab7b96fe1b672a4942117117ff3b4c6",
+        "bytes": 1362
+      },
+      {
+        "path": "runbooks/observability/prometheus-target-down.md",
+        "sha256": "2e2495be9c1a1c3f685ec2bedb862b222374176900f022a0e30512c0898d5907",
+        "bytes": 1448
+      },
+      {
+        "path": "runbooks/security/http-brute-force.md",
+        "sha256": "5e8aecfdfa18125916af248b6ba32f2db088389fb862fa0f96c82a0dbc720eac",
+        "bytes": 2249
+      },
+      {
+        "path": "runbooks/security/port-scan.md",
+        "sha256": "e2985a0f9635280b5710dd02eacee6cf1c33bb814202ffddd549762403db5fee",
+        "bytes": 1464
+      },
+      {
+        "path": "runbooks/security/ssh-brute-force.md",
+        "sha256": "84cfda85cdb7399ffed80371c8b576646c86110f7a545024c8c98222cf9b44f6",
+        "bytes": 1507
+      }
+    ]
+  },
+  "python_version": "3.11.16 (main, Sep  1 2026, 14:15:24) [MSC v.1944 64 bit (AMD64)]",
+  "production_modules_reused": [
+    "agent.llm.prompts.assemble_prompt_from_collected",
+    "agent.llm.schema.VERDICT_SYSTEM_INSTRUCTION",
+    "agent.llm.schema.parse_verdict_text",
+    "agent.rag.local_runbooks_loader.load_local_runbooks",
+    "agent.rag.vector_store.build_index",
+    "agent.rag.vector_store.similarity_search"
+  ]
+}

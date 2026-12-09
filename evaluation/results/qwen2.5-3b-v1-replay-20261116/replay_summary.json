@@ -1,0 +1,23 @@
+{
+  "requests": 72,
+  "ollama_version_now": "0.40.16",
+  "model_digest_now": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+  "raw_output_identical": 0,
+  "severity_identical": 43,
+  "signature_identical": 23,
+  "scenarios_with_any_severity_change": [
+    "C01",
+    "C02",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C09",
+    "C14",
+    "C15",
+    "C16",
+    "C19",
+    "C21",
+    "C24"
+  ]
+}

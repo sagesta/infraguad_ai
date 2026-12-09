@@ -1,0 +1,15 @@
+== v1-frozen: strict-valid 72/72 | relaxed-usable 72/72 | exact 29/72 (40.3% of usable; 40.3% of all 72) | high/critical below high 6/30
+    ok        [15, 0, 0, 0]
+    warning   [12, 0, 9, 6]
+    high      [0, 6, 8, 10]
+    critical  [0, 0, 0, 6]
+== v2-no-defs: strict-valid 38/72 | relaxed-usable 72/72 | exact 30/72 (41.7% of usable; 41.7% of all 72) | high/critical below high 9/30
+    ok        [15, 0, 0, 0]
+    warning   [18, 3, 3, 3]
+    high      [0, 9, 6, 9]
+    critical  [0, 0, 0, 6]
+== v3-defs: strict-valid 37/72 | relaxed-usable 72/72 | exact 40/72 (55.6% of usable; 55.6% of all 72) | high/critical below high 9/30
+    ok        [15, 0, 0, 0]
+    warning   [12, 9, 3, 3]
+    high      [0, 9, 10, 5]
+    critical  [0, 0, 0, 6]
